@@ -31,13 +31,13 @@ printf("type your substraction value:");
 scanf("%d",&Substraction);
 
 if ( Addone >= 8 ){
-   printf("value is exixted\n");
+   printf("value is export\n");
 
 } if ( Login >= 9 ){
-   printf("login sucssecfully\n");
+   printf("login successfully\n");
 
 } if ( Reset  >= 10 ){
-   printf("reset sucssecfully\n");
+   printf("reset pulling is fully\n");
 
 } if ( Addition >= 11 ){
    printf("num is additional done\n");
@@ -45,7 +45,7 @@ if ( Addone >= 8 ){
 } if ( Substraction == 67 ){
    printf("this no not substraction becouse one num is opreter and second num is oprent\n");
 
-} else (printf("empty becouse your code is wrong\n"));
+} else (printf("empty because your code is wrong\n"));
 
 
 }
